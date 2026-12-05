@@ -10,6 +10,7 @@
 - [크롬 웹스토어](https://chromewebstore.google.com/detail/kliegjogabngpjjcmjigngfjjpegacjk)
 
 ## 가이드 글
+- [단기 알바 일당 문자에 카톡 ID로 상담하라는데, 괜찮을까요?](https://its-a-trap.app/guide/part-time-job-kakao-id-smishing): 일당 높은 단기 알바 문자가 오고 상담은 카카오톡 ID로만 하라고 한다면 먼저 멈추세요. 정부 안내가 알려 주는 구인 사기 확인법과 이미 연락했을 때의 대처, 신고처를 정리했습니다.
 - [저금리 대환대출 문자, 기존 대출부터 갚으라고 하면 사기일까요? 확인하는 법](https://its-a-trap.app/guide/loan-refinance-prepay-smishing): '저금리 대환대출 대상입니다, 기존 대출을 먼저 상환하세요' 문자는 금융당국이 사기라고 경고한 수법입니다. 받았을 때 확인하는 순서, 이미 송금했을 때 대처, its-a-trap으로 확인하면 어떻게 보이는지 정리했습니다.
 - ['당일 대출, 무서류, 카톡 상담' 문자가 왔어요. 불법사금융 대출 광고 문자 확인법](https://its-a-trap.app/guide/same-day-loan-kakao-ad-smishing): 금융위원회는 '당일 대출', '무서류·무담보'를 내세운 문자·SNS 광고를 불법사금융의 접근 방식으로 안내합니다. 대출 문자를 받았을 때 업체를 확인하는 순서와, 이미 선입금했거나 연락했을 때 신고하는 곳을 정리했습니다.
 - ['휴대폰 요금 미납, 이용 정지 예정' 문자, 눌러도 될까요? 통신사 사칭 문자 확인법](https://its-a-trap.app/guide/phone-bill-overdue-smishing): SK텔레콤은 스미싱을 주소를 누르면 휴대폰 결제와 금융정보를 빼내는 수법으로 안내합니다. 요금 미납·연체 문자의 링크를 누르기 전에 확인하는 순서와, 이미 눌렀을 때 결제 차단·신고하는 방법을 정리했습니다.
