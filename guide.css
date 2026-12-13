@@ -49,6 +49,7 @@
 .sources li { margin: var(--space-2xs) 0; }
 
 .quick { margin: 0 0 var(--space-lg); padding: var(--space-sm) var(--space-md); border-left: 4px solid var(--accent); background: var(--paper-2, transparent); font-size: var(--text-sm); line-height: 1.65; }
+@media (hover: none) and (pointer: coarse) { .quick-pc { display: none; } }
 
 .install {
   margin-top: var(--space-2xl); padding: var(--space-lg) 0 0;
