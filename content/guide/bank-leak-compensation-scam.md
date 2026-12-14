@@ -39,7 +39,7 @@ sources:
   - { title: "현대캐피탈 홈페이지 대표번호 (확인일)", url: "https://www.hyundaicapital.com/main/main/CPMNMN0101.hc", date: 2026-10-05 }
   - { title: "불법스팸대응센터 118 (한국인터넷진흥원)", url: "https://spam.kisa.or.kr", date: 2026-09-16 }
   - { title: "피싱안심SOS 1394 (경찰청 전기통신금융사기 통합대응단)", url: "https://www.counterscam112.go.kr", date: 2026-09-16 }
-  - { title: "경찰청 112", url: "https://www.police.go.kr", date: 2026-09-16 }
+  - { title: "경찰청 사이버범죄 신고시스템, 긴급신고 112 안내 (확인일)", url: "https://ecrm.police.go.kr/minwon/main", date: 2026-12-14 }
   - { title: "금융감독원 1332", url: "https://www.fss.or.kr", date: 2026-09-16 }
 faq:
   - { q: "hanafn.com에서 온 메일은 하나은행이 보낸 건가요?", a: "하나은행은 공식 고객센터에 @hanafn.com을 쓰는 민원 접수 주소를 공개합니다. 도메인이 같아도 받은 메일의 발신자는 따로 확인하세요. 유출 조회나 보상 안내를 받았다면 하나은행 앱을 직접 열거나 공식 사이트에 나온 고객센터 번호로 전화하세요." }
