@@ -1,4 +1,4 @@
-/* Hallmark 2026-11-05: 가이드 글 속 카드 그림(.demo) — 감정서 원장 줄, 상자·그림자 추가 없음 */
+/* Hallmark 2026-12-15: 가이드 설치 링크는 PC에서, 메일로 보내는 링크는 터치 화면에서 표시 */
 /* 가이드(블로그) — home.css의 머리·버튼·바닥을 그대로 쓰고, 글 읽기 폭과 짜임만 더한다.
  * 감정서 모티프: 굵은 먹줄 아래 항목, 가는 줄로 나눈 원장. 토큰은 tokens.css */
 
@@ -49,13 +49,15 @@
 .sources li { margin: var(--space-2xs) 0; }
 
 .quick { margin: 0 0 var(--space-lg); padding: var(--space-sm) var(--space-md); border-left: 4px solid var(--accent); background: var(--paper-2, transparent); font-size: var(--text-sm); line-height: 1.65; }
-@media (hover: none) and (pointer: coarse) { .quick-pc { display: none; } }
+@media (hover: none) and (pointer: coarse) {
+  .quick-pc, .demo .btn, .install .btn { display: none; }
+}
 
 .install {
   margin-top: var(--space-2xl); padding: var(--space-lg) 0 0;
   border-top: 2px solid var(--ink);
 }
-.install p:last-child { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm) var(--space-lg); margin: var(--space-md) 0 0; }
+.install .on-phone { margin: var(--space-md) 0 0; }
 
 /* 글 목록 */
 .posts { list-style: none; margin: var(--space-xl) 0 0; padding: 0; border-top: 2px solid var(--ink); }
