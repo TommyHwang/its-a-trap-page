@@ -10,6 +10,7 @@
 - [크롬 웹스토어](https://chromewebstore.google.com/detail/kliegjogabngpjjcmjigngfjjpegacjk)
 
 ## 가이드 글
+- [검찰이라며 모텔에 들어가 코인을 사라고 하면? 셀프 감금형 보이스피싱 대처법](https://its-a-trap.app/guide/self-confinement-voice-phishing): 수사기관을 내세워 숙박업소에 머물게 하고 가상자산을 사서 보내게 하는 '셀프 감금형' 보이스피싱. 전화나 문자를 받았을 때 확인하는 순서와 이미 송금했을 때 할 일을 정리했습니다.
 - ['엄마, 나 폰 고장났어' 문자, 송금 전에 확인하는 법](https://its-a-trap.app/guide/family-phone-broken-messenger-phishing): 자녀나 가족이라며 폰이 고장났다고 연락해 돈이나 신분증을 요구하는 문자가 오면 정부 안내는 전화로 직접 확인하기 전에는 송금하지 말라고 합니다. 확인하는 순서와 눌렀을 때 대처를 정리했습니다.
 - [하이패스·고속도로 미납 통행료 문자, 링크 누르기 전에 확인하는 법](https://its-a-trap.app/guide/highway-toll-unpaid-smishing): 미납 통행료를 오늘까지 내라는 문자가 오면 한국도로공사는 차량번호와 금액을 함께 안내한다고 밝혔습니다. 링크 대신 확인하는 순서와 눌렀을 때 대처를 정리했습니다.
 - [보이스피싱 예방 지원금 문자, 진짜일까요? 링크 누르기 전에 확인하는 법](https://its-a-trap.app/guide/voice-phishing-prevention-subsidy-smishing): 정부는 지원금을 전화나 문자로 신청받지 않는다고 밝혀 왔습니다. '보이스피싱 예방 지원금 대상자' 문자를 받았을 때 확인하는 순서와 눌렀을 때 대처를 정리했습니다.
