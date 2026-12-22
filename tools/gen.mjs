@@ -211,7 +211,9 @@ const demo = (campaign) => `<figure class="demo">
 </figure>`;
 
 function postPage(p, posts) {
-  const others = posts.filter((o) => o.slug !== p.slug).slice(0, 3);
+  /* 늘 최신 3편만 걸면 나머지 글은 내부 링크를 못 받는다(31개 중 색인 5개, 12-22). 목록에서 다음 3편을 돌아가며 건다 */
+  const at = posts.indexOf(p);
+  const others = [1, 2, 3].map((n) => posts[(at + n) % posts.length]).filter((o) => o !== p);
   const path = `/guide/${p.slug}`;
   const { html: body, toc } = markdown(p.body);
   /* "its-a-trap에서 … 어떻게 보이나요?" 절 머리 바로 아래에 실제 카드 그림과 설치 단추.
@@ -299,6 +301,18 @@ for (const p of posts) {
 }
 mkdirSync(join(root, "guide"), { recursive: true });
 writeFileSync(join(root, "guide/index.html"), indexPage(posts));
+
+/* 홈은 구글이 자주 긁어 가는 페이지라 전체 글 링크를 둔다. <!-- guides --> 사이만 다시 쓴다 */
+const homePath = join(root, "index.html");
+const home = readFileSync(homePath, "utf8");
+const marks = /(<!-- guides -->)[\s\S]*?(<!-- \/guides -->)/;
+if (!marks.test(home)) throw new Error("index.html에 <!-- guides --> 표시가 없다");
+const homeNext = home.replace(marks, (_, a, b) => `${a}
+    <ul class="all-guides">
+${posts.map((p) => `      <li><a class="link" href="/guide/${p.slug}">${esc(p.title)}</a></li>`).join("\n")}
+    </ul>
+    ${b}`);
+if (homeNext !== home) writeFileSync(homePath, homeNext);
 
 /* 손으로 쓴 페이지의 lastmod는 그 파일의 마지막 커밋 날짜. 파일 mtime은 clone·체크아웃 때마다 바뀌어 못 쓴다.
    커밋 전 고친 파일은 오늘 날짜(곧 커밋해 배포할 것이므로) */
