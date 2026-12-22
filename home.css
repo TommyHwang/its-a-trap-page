@@ -232,6 +232,8 @@ figure img { box-shadow: var(--shot-shadow); }
 .cases .src { font-size: var(--text-sm); color: var(--ink-2); }
 .cases .src:hover { color: var(--accent); }
 .more { margin: var(--space-xl) 0 0; }
+.all-guides { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: var(--space-2xl); font-size: var(--text-sm); }
+.all-guides li { break-inside: avoid; padding: var(--space-xs) 0; }
 
 /* ---- 5. 나가는 정보 — 팝업의 "보내는 정보" 원장과 같은 짜임 ---- */
 .home > .privacy {
@@ -298,7 +300,7 @@ figure img { box-shadow: var(--shot-shadow); }
   html { scroll-snap-type: y mandatory; }
   .home > section { padding: var(--space-2xl) 0; }
   .nav, .home > .facts, .home > .evidence, .home > .cases-wrap,
-  .home > .privacy, .home > .setup, .home > .asks { scroll-snap-align: start; }
+  .home > .guides-all, .home > .privacy, .home > .setup, .home > .asks { scroll-snap-align: start; }
   .foot { scroll-snap-align: end; }
   .home > .hero { min-height: calc(100dvh - 4.4rem); padding: var(--space-xl) 0; }
   .stage-card { max-height: calc(100dvh - 15rem); width: auto; }
@@ -327,6 +329,7 @@ figure img { box-shadow: var(--shot-shadow); }
   .facts dl > div:nth-child(n+3) { border-top: 1px solid var(--rule); }
   .compare > div { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); }
   .story-prose, .check-groups, .cases, .asks-grid { grid-template-columns: minmax(0, 1fr); }
+  .all-guides { columns: 1; }
   .cases li:nth-child(2) { border-top: 1px solid var(--rule); }
 }
 /* 폰 크롬은 확장을 못 깐다. 좁은 화면 머리에서는 설치 버튼 대신 문자 확인·가이드만 둔다 */
