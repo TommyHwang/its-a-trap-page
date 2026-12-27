@@ -102,3 +102,4 @@ button.btn:disabled, button.btn-line:disabled { opacity: 0.5; cursor: default; t
 @media (prefers-reduced-motion: reduce) {
   button.btn, button.btn-line { transition: none; }
 }
+.result .fine + .fine { margin-top: var(--space-sm); }
