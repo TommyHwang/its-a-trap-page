@@ -4,7 +4,7 @@ description: "공정거래위원회는 조사 공문을 이메일로 보내지 �
 slug: ftc-investigation-notice-email
 campaign: ftc-notice-mail
 published: 2026-10-03
-updated: 2026-12-29
+updated: 2026-12-30
 keywords: [공정위 조사통지서 메일, 전자상거래 위반행위 조사통지서, 공정거래위원회 사칭 메일, 공정위 사칭 메일 확인, 조사통지서 첨부파일]
 sources:
   - { title: "공정위 사칭 해킹메일 피해 주의…'절대 열람하지 말 것' (이투데이)", url: "https://www.etoday.co.kr/news/view/1775570", date: 2019-07-10 }
@@ -67,7 +67,7 @@ faq:
 
 ## 1월에 함께 확인할 메일과 문자
 
-개인 일반과세자는 1월 25일까지 부가가치세를 신고합니다. 이 무렵 세금계산서나 국세청 이름이 붙은 메일을 받으면 첨부 파일을 열기 전에 [국세청 전자세금계산서 메일 확인법](/guide/nts-e-tax-invoice-email)을 먼저 보세요. 연말정산 환급금을 앞세운 문자는 [연말정산 문자 확인법](/guide/yearend-tax-nts-smishing)에 정리했습니다. 문자나 카톡으로 받은 글은 [사기 문자 확인](/check)에 붙여 넣어 볼 수 있습니다.
+개인 일반과세자는 1월 25일까지 부가가치세를 신고합니다. 이 무렵 세금계산서나 국세청 이름이 붙은 메일을 받으면 첨부 파일을 열기 전에 [국세청 전자세금계산서 메일 확인법](/guide/nts-e-tax-invoice-email)을 먼저 보세요. 연말정산 환급금을 앞세운 문자는 [연말정산 문자 확인법](/guide/yearend-tax-nts-smishing)에 정리했습니다. 자동차세 연납이나 위택스를 내세운 문자는 [자동차세 연납 문자 확인법](/guide/car-tax-prepay-wetax-smishing)을 보세요. 문자나 카톡으로 받은 글은 [사기 문자 확인](/check)에 붙여 넣어 볼 수 있습니다.
 
 ## its-a-trap에서 이 메일을 열면 어떻게 보이나요?
 
