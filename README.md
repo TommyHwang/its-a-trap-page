@@ -41,4 +41,4 @@
 
 ## 구조
 
-정적 사이트예요. 글 원고는 `content/guide/`에 두고 `node tools/gen.mjs`로 `guide/`의 HTML을 만들어요.
+정적 사이트예요. 글 원고는 `content/guide/`에 두고 `node tools/gen.mjs`로 `guide/`의 HTML을 만들어요. 같은 명령이 `sitemap.xml`과 `rss.xml`도 다시 써요.
