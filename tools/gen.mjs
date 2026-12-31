@@ -4,6 +4,7 @@
      guide/<slug>.html         글 페이지(cleanUrls로 /guide/<slug>)
      guide/index.html          글 목록
      sitemap.xml               전체 페이지
+     rss.xml                   가이드 글 피드(서치 콘솔·네이버 서치어드바이저에 제출)
      llms.txt                  "## 가이드 글" 칸만 다시 쓴다(나머지는 손으로 쓴 그대로)
    결과 HTML도 커밋한다. Vercel은 빌드 없이 정적 파일을 그대로 낸다.
 
@@ -162,6 +163,7 @@ function head({ title, description, path, type = "website", jsonld, published, u
 <meta property="article:modified_time" content="${updated || published}">` : ""}
 <link rel="icon" href="/favicon.png">
 <link rel="apple-touch-icon" href="/icon.png">
+<link rel="alternate" type="application/rss+xml" title="its-a-trap 가이드" href="${SITE}/rss.xml">
 <link rel="stylesheet" href="/fonts/pretendard.css">
 <link rel="stylesheet" href="/tokens.css">
 <link rel="stylesheet" href="/home.css">
@@ -333,6 +335,30 @@ writeFileSync(join(root, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 ${urls.map((u) => `  <url><loc>${SITE}${u.loc === "/" ? "/" : u.loc}</loc><lastmod>${u.lastmod}</lastmod></url>`).join("\n")}
 </urlset>
 `);
+/* rss.xml — sitemap에만 있는 새 글을 검색 로봇이 더 빨리 알게 한다(34개 중 색인 5개, 12-31).
+   최근에 고친 글이 앞에 온다. 날짜는 sitemap lastmod와 같은 원고 값 */
+const rfc822 = (d) => new Date(kst(d)).toUTCString();
+const feed = [...posts].sort((a, b) => b.updated.localeCompare(a.updated) || b.published.localeCompare(a.published));
+writeFileSync(join(root, "rss.xml"), `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>its-a-trap 가이드</title>
+  <link>${SITE}/guide</link>
+  <description>사칭 메일·문자를 확인하는 방법</description>
+  <language>ko</language>
+  <atom:link href="${SITE}/rss.xml" rel="self" type="application/rss+xml"/>${newest ? `
+  <lastBuildDate>${rfc822(newest)}</lastBuildDate>` : ""}
+${feed.map((p) => `  <item>
+    <title>${esc(p.title)}</title>
+    <link>${SITE}/guide/${p.slug}</link>
+    <guid>${SITE}/guide/${p.slug}</guid>
+    <pubDate>${rfc822(p.published)}</pubDate>
+    <description>${esc(p.description)}</description>
+  </item>`).join("\n")}
+</channel>
+</rss>
+`);
+
 /* llms.txt — 글 목록 칸만 갈아 끼운다. 칸이 없으면 끝에 붙인다 */
 const llmsPath = join(root, "llms.txt");
 const llmsGuide = `## 가이드 글\n${posts.map((p) => `- [${p.title}](${SITE}/guide/${p.slug}): ${p.description}`).join("\n")}\n`;
@@ -341,4 +367,4 @@ writeFileSync(llmsPath, /^## 가이드 글\n/m.test(llms)
   ? llms.replace(/^## 가이드 글\n[\s\S]*?(?=^## |(?![\s\S]))/m, llmsGuide + (/^## 가이드 글\n[\s\S]*?^## /m.test(llms) ? "\n" : ""))
   : `${llms.replace(/\n*$/, "\n")}\n${llmsGuide}`);
 
-console.log(`✅ 가이드 ${posts.length}편 · guide/index.html · sitemap.xml (${urls.length} URL) — ${SITE}`);
+console.log(`✅ 가이드 ${posts.length}편 · guide/index.html · sitemap.xml (${urls.length} URL) · rss.xml — ${SITE}`);
