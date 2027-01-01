@@ -6,7 +6,14 @@
   <description>사칭 메일·문자를 확인하는 방법</description>
   <language>ko</language>
   <atom:link href="https://its-a-trap.app/rss.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
+  <item>
+    <title>저작권 침해·위반 신고 메일, 사칭인지 확인하는 법</title>
+    <link>https://its-a-trap.app/guide/copyright-infringement-notice-email</link>
+    <guid>https://its-a-trap.app/guide/copyright-infringement-notice-email</guid>
+    <pubDate>Sat, 03 Oct 2026 00:00:00 GMT</pubDate>
+    <description>저작권 침해나 위반을 알리는 메일을 받았다면 링크와 첨부 파일을 열기 전에 보낸 주소를 확인하세요. 한국저작권보호원과 한국저작권위원회를 구별하는 법과 기관 대표번호를 정리했습니다.</description>
+  </item>
   <item>
     <title>자동차세 연납 문자, 위택스가 보낸 게 맞을까요? 링크 누르기 전에 확인하는 법</title>
     <link>https://its-a-trap.app/guide/car-tax-prepay-wetax-smishing</link>
@@ -62,13 +69,6 @@
     <guid>https://its-a-trap.app/guide/self-confinement-voice-phishing</guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     <description>수사기관을 내세워 숙박업소에 머물게 하고 가상자산을 사서 보내게 하는 '셀프 감금형' 보이스피싱. 전화나 문자를 받았을 때 확인하는 순서와 이미 송금했을 때 할 일을 정리했습니다.</description>
-  </item>
-  <item>
-    <title>저작권 침해·위반 신고 메일, 사칭인지 확인하는 법</title>
-    <link>https://its-a-trap.app/guide/copyright-infringement-notice-email</link>
-    <guid>https://its-a-trap.app/guide/copyright-infringement-notice-email</guid>
-    <pubDate>Sat, 03 Oct 2026 00:00:00 GMT</pubDate>
-    <description>저작권 침해나 위반을 알리는 메일을 받았다면 링크와 첨부 파일을 열기 전에 보낸 주소를 확인하세요. 한국저작권보호원과 한국저작권위원회를 구별하는 법과 기관 대표번호를 정리했습니다.</description>
   </item>
   <item>
     <title>'엄마, 나 폰 고장났어' 문자, 송금 전에 확인하는 법</title>
