@@ -4,7 +4,7 @@ description: "관세 미납이나 통관 보류, 유출 조회를 알리는 문�
 slug: customs-impersonation-smishing
 campaign: customs-impersonation-smishing
 published: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-02
 keywords: [관세청 사칭 문자, 세관 사칭 문자, 관세청 개인정보 유출, 세관신고 유출 확인, 여행자 세관신고 해킹, 관세 미납 문자, 통관 보류 문자, 관세청 알림톡 진짜, 관세청 125, 해외직구 통관 조회, 개인통관고유부호 도용]
 sources:
   - { title: "관세청, 세관신고 웹 뚫렸다…86만 명 이름·생년월일 유출 추정 (내외경제TV)", url: "https://www.nbntv.co.kr/news/articleView.html?idxno=4029737", date: 2026-12-25 }
@@ -60,7 +60,7 @@ faq:
 
 모두 가짜는 아닙니다. 유출이 의심되는 사람에게는 12월 25일 알림톡으로 안내문이 갔습니다. 안내문은 관세청과 세관, 한국관세정보원이 문자나 메신저 링크로 앱 설치, 개인정보 입력, 계좌이체를 요구하지 않는다고 알립니다([내외경제TV, 2026-12-25](https://www.nbntv.co.kr/news/articleView.html?idxno=4029737)).
 
-이 가운데 하나라도 요구하면 멈추세요. 진짜인지 헷갈리면 알림톡 속 번호 말고 125로 물어보세요.
+이 가운데 하나라도 요구하면 멈추세요. 진짜인지 헷갈리면 알림톡 속 번호 말고 125로 물어보세요. 식품회사나 쇼핑몰 이름으로 유출 안내를 받았다면 [유출 안내 문자 확인법](/guide/leak-notice-impersonation-call-sms)을 보세요.
 
 ## 관세청이 하지 않는 일은 무엇인가요?
 

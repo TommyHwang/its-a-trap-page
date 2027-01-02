@@ -8,6 +8,20 @@
   <atom:link href="https://its-a-trap.app/rss.xml" rel="self" type="application/rss+xml"/>
   <lastBuildDate>Sat, 02 Jan 2027 00:00:00 GMT</lastBuildDate>
   <item>
+    <title>개인정보 유출 안내 문자, 진짜인지 확인하는 법 (콜센터 해킹 뒤 사칭 전화 구별)</title>
+    <link>https://its-a-trap.app/guide/leak-notice-impersonation-call-sms</link>
+    <guid>https://its-a-trap.app/guide/leak-notice-impersonation-call-sms</guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+    <description>유출 안내 문자는 진짜로도 옵니다. 링크를 누르거나 걸려 온 전화에 답하지 말고 회사 대표번호로 직접 물어보세요. 2026년 12월 콜센터 업체 해킹으로 샌 정보와 회사별 문의 번호를 공지 원문으로 정리했습니다.</description>
+  </item>
+  <item>
+    <title>세관·관세청 문자, 진짜인지 확인하는 법 (세관신고 정보 유출 뒤 주의할 점)</title>
+    <link>https://its-a-trap.app/guide/customs-impersonation-smishing</link>
+    <guid>https://its-a-trap.app/guide/customs-impersonation-smishing</guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+    <description>관세 미납이나 통관 보류, 유출 조회를 알리는 문자를 받았다면 링크를 누르지 말고 관세청 누리집에서 직접 조회하거나 125에 물어보세요. 관세청이 공식으로 안내한 사칭 구별법과 확인 순서를 정리했습니다.</description>
+  </item>
+  <item>
     <title>저작권 침해·위반 신고 메일, 사칭인지 확인하는 법</title>
     <link>https://its-a-trap.app/guide/copyright-infringement-notice-email</link>
     <guid>https://its-a-trap.app/guide/copyright-infringement-notice-email</guid>
@@ -34,13 +48,6 @@
     <guid>https://its-a-trap.app/guide/bank-leak-compensation-scam</guid>
     <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
     <description>유출 조회나 보상 안내 링크는 누르지 말고 은행 앱이나 대표번호로 확인하세요. 2026년 10월 신한·KB국민·하나·BNK부산은행을 비롯한 금융회사 7곳에서 고객 정보가 샌 뒤 안전계좌 이체, OTP 입력, 대출 상환금 입금을 요구하는 연락을 가려내는 순서를 정리했습니다.</description>
-  </item>
-  <item>
-    <title>세관·관세청 문자, 진짜인지 확인하는 법 (세관신고 정보 유출 뒤 주의할 점)</title>
-    <link>https://its-a-trap.app/guide/customs-impersonation-smishing</link>
-    <guid>https://its-a-trap.app/guide/customs-impersonation-smishing</guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-    <description>관세 미납이나 통관 보류, 유출 조회를 알리는 문자를 받았다면 링크를 누르지 말고 관세청 누리집에서 직접 조회하거나 125에 물어보세요. 관세청이 공식으로 안내한 사칭 구별법과 확인 순서를 정리했습니다.</description>
   </item>
   <item>
     <title>새해 인사·연하장 문자 링크, 누르기 전에 확인하는 법</title>
